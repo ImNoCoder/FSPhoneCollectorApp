@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Voucher Collector",
+    "slug": "voucher-collector",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Это приложение использует камеру для сканирования штрих-кодов ваучеров."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-barcode-scanner",
+        {
+          "cameraPermission": "Разрешите доступ к камере для сканирования штрих-кодов ваучеров."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e07b9c73-bb9b-4f7a-9414-48ed1fe9f58e"
+      }
+    }
+  }
+}
